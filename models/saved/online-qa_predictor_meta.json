@@ -1,0 +1,23 @@
+{
+  "dataset": "online-qa",
+  "num_accesses": 100000,
+  "train_samples": 70000,
+  "val_metrics": {
+    "mae": 11018.619297510477,
+    "rmse": 11066.874275851116,
+    "r2": -60.056691440287736,
+    "num_predictions": 28887
+  },
+  "feature_importance": {
+    "access_rate": 564613533546.1838,
+    "frequency": 6518826045856.756,
+    "max_interval": 51065416229.919556,
+    "mean_interval": 577397420942.8984,
+    "min_interval": 133725308673.0,
+    "recency": 0.0,
+    "recent_access_count": 0.0,
+    "recent_trend": 309604950254.0205,
+    "std_interval": 12732169037.644798,
+    "time_of_access": 1487869864278.8984
+  }
+}

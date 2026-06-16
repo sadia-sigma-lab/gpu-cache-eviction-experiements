@@ -1,0 +1,23 @@
+{
+  "dataset": "qb-video",
+  "num_accesses": 100000,
+  "train_samples": 70000,
+  "val_metrics": {
+    "mae": 17268.972217046477,
+    "rmse": 17750.824349536193,
+    "r2": -14.778382284839457,
+    "num_predictions": 20474
+  },
+  "feature_importance": {
+    "access_rate": 3166975560526.0,
+    "frequency": 33667551680858.8,
+    "max_interval": 141143807273.0,
+    "mean_interval": 1707449834382.0,
+    "min_interval": 300141195580.0,
+    "recency": 0.0,
+    "recent_access_count": 0.0,
+    "recent_trend": 46555779099.0,
+    "std_interval": 141651279623.0,
+    "time_of_access": 8725984919044.0
+  }
+}

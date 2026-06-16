@@ -1,0 +1,23 @@
+{
+  "dataset": "qwen-bailian",
+  "num_accesses": 100000,
+  "train_samples": 70000,
+  "val_metrics": {
+    "mae": 14168.471665662473,
+    "rmse": 14240.78348863216,
+    "r2": -68.39214420315261,
+    "num_predictions": 28346
+  },
+  "feature_importance": {
+    "access_rate": 745769381816.4961,
+    "frequency": 10151175265430.71,
+    "max_interval": 59414896342.0,
+    "mean_interval": 820841460789.0,
+    "min_interval": 83552507436.0,
+    "recency": 0.0,
+    "recent_access_count": 0.0,
+    "recent_trend": 21976953404.898438,
+    "std_interval": 28171875812.30078,
+    "time_of_access": 2099169333084.0
+  }
+}

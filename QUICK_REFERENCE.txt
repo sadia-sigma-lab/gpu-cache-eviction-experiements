@@ -1,0 +1,142 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                 LCR REPRODUCTION - QUICK REFERENCE               ║
+║               Using Conda Environment Management                 ║
+╚══════════════════════════════════════════════════════════════════╝
+
+🎯 FIRST TIME SETUP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+cd "KV cache/lcr_reproduction"
+bash scripts/setup_environment.sh
+
+→ Creates conda environment: lcr_reproduction
+→ Installs all dependencies
+→ Takes ~5 minutes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 ACTIVATE ENVIRONMENT (Anytime, Anywhere)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Option 1 (From anywhere):
+  conda activate lcr_reproduction
+
+Option 2 (From project directory):
+  source activate.sh
+
+Your prompt will change to:
+  (lcr_reproduction) user@host:~$
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔬 RUN EXPERIMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Quick Test (5 min):
+  bash scripts/quick_test.sh
+
+Full Reproduction (30-60 min):
+  bash scripts/run_all_experiments.sh
+
+Custom Experiment:
+  python experiments/run_comparison.py \
+    --num-accesses 50000 \
+    --cache-ratios 0.01 0.05 0.10
+
+→ Scripts automatically activate environment!
+→ No need to manually activate for scripts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ VIEW RESULTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ls results/
+cat results/quick_test/results.json
+open results/quick_test/hit_rate_comparison.png
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔌 DEACTIVATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+conda deactivate
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Start Here:
+  → 00_START_HERE_FIRST.md    (Quick start)
+  → CONDA_SETUP_GUIDE.md       (Conda details)
+  → UPDATED_FOR_CONDA.md       (What changed)
+
+Complete Guides:
+  → README.md                  (Overview)
+  → MASTER_GUIDE.md            (Navigation)
+  → REPRODUCTION_GUIDE.md      (Step-by-step)
+  → TECHNICAL_DETAILS.md       (Implementation)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ COMMON COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Check environments:
+  conda env list
+
+View installed packages:
+  conda activate lcr_reproduction
+  conda list
+
+Remove environment:
+  conda env remove -n lcr_reproduction
+
+Recreate environment:
+  conda env remove -n lcr_reproduction
+  bash scripts/setup_environment.sh
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 WHY CONDA?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Activate from ANYWHERE (no need to cd to project)
+✅ Named environment (not path-based like venv)
+✅ Easy to manage and remove
+✅ Works across multiple terminals
+✅ Project-specific and isolated
+
+Old way (venv):
+  cd /path/to/project
+  source venv/bin/activate  ❌ Path-dependent
+
+New way (conda):
+  conda activate lcr_reproduction  ✅ Works anywhere!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 TYPICAL WORKFLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Activate (from anywhere):
+   conda activate lcr_reproduction
+
+2. Navigate to project:
+   cd "KV cache/lcr_reproduction"
+
+3. Run experiments:
+   bash scripts/quick_test.sh
+
+4. Check results:
+   ls results/
+
+5. Deactivate when done:
+   conda deactivate
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help? See CONDA_SETUP_GUIDE.md
+
+Happy reproducing! 🚀

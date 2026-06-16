@@ -1,0 +1,23 @@
+{
+  "dataset": "ad-ctr-user",
+  "num_accesses": 100000,
+  "train_samples": 70000,
+  "val_metrics": {
+    "mae": 17890.460638281704,
+    "rmse": 18497.646477503855,
+    "r2": -12.837276112392288,
+    "num_predictions": 19606
+  },
+  "feature_importance": {
+    "access_rate": 2359360950899.0,
+    "frequency": 24629196186450.0,
+    "max_interval": 132772306868.0,
+    "mean_interval": 1986528202970.0,
+    "min_interval": 165747297686.0,
+    "recency": 0.0,
+    "recent_access_count": 0.0,
+    "recent_trend": 338026146474.0,
+    "std_interval": 68152600918.0,
+    "time_of_access": 7470030443574.0
+  }
+}

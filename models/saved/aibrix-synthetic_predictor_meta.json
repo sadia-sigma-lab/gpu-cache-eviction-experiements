@@ -1,0 +1,23 @@
+{
+  "dataset": "aibrix-synthetic",
+  "num_accesses": 100000,
+  "train_samples": 70000,
+  "val_metrics": {
+    "mae": 7205.99258851503,
+    "rmse": 7238.865212503967,
+    "r2": -36.43192607375947,
+    "num_predictions": 29193
+  },
+  "feature_importance": {
+    "access_rate": 361115961298.48,
+    "frequency": 4806433192954.78,
+    "max_interval": 48937465590.89844,
+    "mean_interval": 391193940655.0,
+    "min_interval": 60374560288.0,
+    "recency": 0.0,
+    "recent_access_count": 7067340.0,
+    "recent_trend": 106822025228.0,
+    "std_interval": 11034707586.898438,
+    "time_of_access": 1091190595679.3047
+  }
+}
